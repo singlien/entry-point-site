@@ -205,14 +205,9 @@
       border-color: #cfe4d5;
       background: var(--mist);
     }
-    .notice p, .policy p { margin: 0; color: var(--muted); }
+    .notice p { margin: 0; color: var(--muted); }
     .notice p + p { margin-top: .65rem; }
-    .policy p { max-width: 45rem; }
-    .policy > section { margin-top: 1.45rem; }
-    .policy h3 { margin: 0 0 .35rem; font-size: 1.06rem; }
-    .policy a { overflow-wrap: anywhere; }
-    #privacy-notice:target .privacy-card,
-    #privacy-policy:target .privacy-card { border-color: var(--accent); }
+    #privacy-notice:target .privacy-card { border-color: var(--accent); }
 
     .footer {
       margin-top: 3.75rem;
@@ -238,7 +233,7 @@
     <nav class="nav" aria-label="主選單">
       <a href="#services">服務連結</a>
       <a href="#privacy-notice">隱私權聲明</a>
-      <a href="#privacy-policy">隱私權政策</a>
+      <a href="./privacy.html">隱私權政策</a>
     </nav>
   </header>
 
@@ -274,41 +269,10 @@
       <h2 id="notice-title">隱私權聲明</h2>
       <div class="privacy-card notice">
         <p>這個入口頁供你瀏覽公開資訊與服務連結。瀏覽時無須登入，本頁也不使用 Cookie、廣告追蹤或流量分析工具。GitHub Pages 會基於安全目的記錄並儲存訪客的 IP 位址。</p>
-        <p><a href="#privacy-policy">閱讀完整隱私權政策</a></p>
+        <p id="privacy-policy"><a href="./privacy.html">閱讀完整隱私權政策</a></p>
       </div>
     </section>
 
-    <section class="section" id="privacy-policy" aria-labelledby="policy-title">
-      <h2 id="policy-title">隱私權政策</h2>
-      <div class="privacy-card policy">
-        <p>最近更新：<time datetime="2026-12-05">2026 年 12 月 5 日</time></p>
-
-        <section aria-labelledby="scope-title">
-          <h3 id="scope-title">適用範圍</h3>
-          <p>本政策適用於 SingLien 服務入口頁，以及就本頁寄給站方的詢問。從本站連出去的各項服務及第三方網站，依各自公布的隱私權政策處理資料。</p>
-        </section>
-
-        <section aria-labelledby="hosting-title">
-          <h3 id="hosting-title">瀏覽及連線紀錄</h3>
-          <p>本頁沒有登入或表單，也不使用 Cookie、瀏覽器儲存或流量分析工具。本頁由 GitHub Pages 託管。無論訪客是否登入 GitHub，GitHub 都會基於安全目的記錄並儲存訪客 IP 位址。詳情請參閱 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隱私權聲明</a>。</p>
-        </section>
-
-        <section aria-labelledby="email-title">
-          <h3 id="email-title">來信資料</h3>
-          <p>你主動寄信時，站方會收到你的電子郵件地址、來信內容，以及你選擇附上的資料。站方將這些資料用於處理與回覆你的詢問，並在處理詢問或依法需要的期間內保留。請避免在信中提供身分證號、密碼或其他與詢問無關的敏感資訊。</p>
-        </section>
-
-        <section aria-labelledby="rights-title">
-          <h3 id="rights-title">資料權利與聯絡方式</h3>
-          <p>若你對本政策有疑問，或想查詢、更正或請求刪除你提供給站方的資料，請寄信至 <a href="mailto:service@singlien.cc.cd">service@singlien.cc.cd</a>。GitHub 持有的連線紀錄，請依 GitHub 隱私權聲明所列方式聯絡該平台。</p>
-        </section>
-
-        <section aria-labelledby="updates-title">
-          <h3 id="updates-title">政策更新</h3>
-          <p>若本頁的資料處理方式變更，站方會在此更新政策與更新日期。</p>
-        </section>
-      </div>
-    </section>
   </main>
 
   <footer class="footer">
@@ -316,7 +280,8 @@
       <span>© 2026 SingLien</span>
       <nav class="nav" aria-label="頁尾選單">
         <a href="#privacy-notice">隱私權聲明</a>
-        <a href="#privacy-policy">隱私權政策</a>
+        <a href="./privacy.html">隱私權政策</a>
+        <a href="./privacy.html#copyright">著作權聲明</a>
         <a href="#top">回到頁首</a>
       </nav>
     </div>
