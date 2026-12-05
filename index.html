@@ -1,88 +1,325 @@
 <!doctype html>
-<html lang="zh-Hant-TW">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="網站目前正在建置中，近期即將正式上線。"
-    />
-    <meta property="og:title" content="網站建置中｜近期上線" />
-    <meta
-      property="og:description"
-      content="我們正在整理內容、測試功能並優化體驗，網站近期即將上線。"
-    />
-    <meta property="og:type" content="website" />
-    <meta name="theme-color" content="#10253f" />
-    <title>網站建置中｜近期上線</title>
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <main class="site-shell" aria-labelledby="page-title">
-      <section class="hero" aria-label="網站狀態">
-        <div class="hero__copy">
-          <p class="eyebrow">Coming Soon</p>
-          <h1 id="page-title">網站建置中</h1>
-          <p class="lead">
-            我們正在整理內容、測試功能並優化瀏覽體驗。這個網站會在近期正式上線，敬請期待。
-          </p>
-          <div class="actions" aria-label="目前進度">
-            <span class="status-pill">內容整理中</span>
-            <span class="status-pill">功能測試中</span>
-            <span class="status-pill">近期上線</span>
-          </div>
-        </div>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SingLien 的服務入口與隱私權資訊。">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#f6f8f4">
+  <link rel="icon" href="data:,">
+  <title>SingLien｜服務入口</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --canvas: #f6f8f4;
+      --surface: #fff;
+      --ink: #182d29;
+      --muted: #4d625a;
+      --accent: #145a45;
+      --line: #dce5dc;
+      --mist: #e5f3e9;
+      --dark: #132c26;
+      font-family: system-ui, "Microsoft JhengHei", "PingFang TC", sans-serif;
+    }
 
-        <div class="visual-panel" aria-hidden="true">
-          <div class="window-card">
-            <div class="window-card__bar">
-              <span></span>
-              <span></span>
-              <span></span>
-            </div>
-            <div class="blueprint">
-              <div class="blueprint__header"></div>
-              <div class="blueprint__line blueprint__line--wide"></div>
-              <div class="blueprint__line"></div>
-              <div class="blueprint__grid">
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-              <div class="blueprint__progress">
-                <span></span>
-              </div>
-            </div>
-          </div>
-          <div class="signal-ring signal-ring--one"></div>
-          <div class="signal-ring signal-ring--two"></div>
-        </div>
-      </section>
+    *, *::before, *::after { box-sizing: border-box; }
 
-      <section class="info-band" aria-label="上線準備">
-        <article>
-          <span class="info-band__number">01</span>
-          <h2>內容準備</h2>
-          <p>正在確認頁面資訊，讓正式上線後的內容清楚、完整且容易閱讀。</p>
-        </article>
-        <article>
-          <span class="info-band__number">02</span>
-          <h2>體驗調整</h2>
-          <p>持續檢查桌機與手機版面，確保不同裝置都能順暢瀏覽。</p>
-        </article>
-        <article>
-          <span class="info-band__number">03</span>
-          <h2>即將公開</h2>
-          <p>完成最後確認後，網站就會正式開放。感謝你的耐心等候。</p>
-        </article>
-      </section>
-    </main>
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.65;
+    }
 
-    <footer class="footer">
-      <p>© <span id="current-year"></span> All rights reserved.</p>
-    </footer>
+    a { color: var(--accent); text-underline-offset: .22em; }
+    a:hover { text-decoration-thickness: .13em; }
+    a:focus-visible { outline: 3px solid #08785a; outline-offset: 5px; }
+    [id] { scroll-margin-top: 1.5rem; }
 
-    <script src="./script.js"></script>
-  </body>
+    .wrap { width: min(70rem, calc(100% - 3rem)); margin-inline: auto; }
+
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -10rem;
+      z-index: 2;
+      background: var(--surface);
+      padding: .5rem 1rem;
+    }
+    .skip:focus { top: 1rem; }
+
+    .topbar, .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: .75rem 1.5rem;
+    }
+    .topbar { min-height: 5.25rem; padding-block: .75rem; }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      white-space: nowrap;
+      color: var(--ink);
+      font-size: 1.14rem;
+      font-weight: 750;
+      text-decoration: none;
+    }
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 2.1rem;
+      height: 2.1rem;
+      border-radius: .55rem;
+      background: var(--dark);
+      color: #c9f3d8;
+      font-size: .73rem;
+      letter-spacing: .03em;
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .15rem 1.35rem;
+    }
+    .nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.75rem;
+      color: var(--muted);
+      font-size: .92rem;
+      text-decoration: none;
+    }
+    .nav a:hover { color: var(--accent); text-decoration: underline; }
+
+    .hero {
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      align-content: center;
+      min-height: 20rem;
+      padding: clamp(1.5rem, 6vw, 4.5rem);
+      overflow: hidden;
+      border-radius: 1.5rem;
+      background: var(--dark);
+      color: #f5fff7;
+    }
+    .hero::before {
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      content: "";
+      background:
+        radial-gradient(ellipse at 98% 15%, #285541, transparent 55%),
+        radial-gradient(ellipse at 80% 125%, #23513f, transparent 58%);
+    }
+    .hero-art {
+      position: absolute;
+      z-index: -1;
+      pointer-events: none;
+      top: -42%;
+      right: -5%;
+      width: min(43%, 29rem);
+      height: 162%;
+      transform: rotate(27deg);
+      opacity: .7;
+    }
+    .hero-art span {
+      position: absolute;
+      inset: 5% 0;
+      border: 1px solid #679481;
+      border-radius: 45% 45% 1.1rem 1.1rem;
+    }
+    .hero-art span:nth-child(2) { inset: 10% 7%; }
+    .hero-art span:nth-child(3) { inset: 15% 14%; }
+    .hero-art span:nth-child(4) { inset: 20% 21%; }
+    .hero-art span:nth-child(5) { inset: 25% 28%; }
+    .hero-art span:nth-child(6) { inset: 30% 35%; }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(2.65rem, 7vw, 4.75rem);
+      line-height: 1.18;
+      letter-spacing: -.045em;
+    }
+    .hero p {
+      margin: 1rem 0 0;
+      color: #c9e2d2;
+      font-size: clamp(1rem, 2.2vw, 1.16rem);
+    }
+
+    .section { padding-top: clamp(2rem, 5vw, 3.75rem); }
+    .section h2 {
+      margin: 0 0 .9rem;
+      font-size: clamp(1.25rem, 3vw, 1.65rem);
+      line-height: 1.35;
+    }
+
+    .empty, .privacy-card, .service-card {
+      border: 1px solid var(--line);
+      border-radius: 1rem;
+      background: var(--surface);
+    }
+    .empty {
+      display: flex;
+      align-items: center;
+      gap: .95rem;
+      min-height: 6rem;
+      margin: 0;
+      padding: 1rem 1.25rem;
+      color: var(--muted);
+    }
+    .empty-mark {
+      display: grid;
+      flex: 0 0 2.45rem;
+      place-items: center;
+      height: 2.45rem;
+      border-radius: .65rem;
+      background: var(--mist);
+      color: var(--accent);
+      font-size: 1.15rem;
+    }
+    .service-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .service-card {
+      display: block;
+      height: 100%;
+      padding: 1.15rem 1.25rem;
+      text-decoration: none;
+    }
+    .service-card:hover { border-color: var(--accent); }
+    .service-card strong { display: block; text-decoration: underline; }
+    .service-card span { display: block; margin-top: .25rem; color: var(--muted); }
+
+    .privacy-card { padding: clamp(1.15rem, 4vw, 2rem); }
+    .notice {
+      border-color: #cfe4d5;
+      background: var(--mist);
+    }
+    .notice p, .policy p { margin: 0; color: var(--muted); }
+    .notice p + p { margin-top: .65rem; }
+    .policy p { max-width: 45rem; }
+    .policy > section { margin-top: 1.45rem; }
+    .policy h3 { margin: 0 0 .35rem; font-size: 1.06rem; }
+    .policy a { overflow-wrap: anywhere; }
+    #privacy-notice:target .privacy-card,
+    #privacy-policy:target .privacy-card { border-color: var(--accent); }
+
+    .footer {
+      margin-top: 3.75rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+    }
+    .footer-inner { min-height: 5.5rem; padding-block: .65rem; }
+
+    @media (max-width: 38rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .topbar { align-items: flex-start; flex-direction: column; gap: .1rem; }
+      .nav { column-gap: .95rem; }
+      .hero { min-height: 16rem; }
+      .hero-art { width: 55%; right: -20%; opacity: .44; }
+      .footer-inner { gap: .2rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main-content">跳到主要內容</a>
+  <header class="wrap topbar" id="top">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">SL</span>SingLien</a>
+    <nav class="nav" aria-label="主選單">
+      <a href="#services">服務連結</a>
+      <a href="#privacy-notice">隱私權聲明</a>
+      <a href="#privacy-policy">隱私權政策</a>
+    </nav>
+  </header>
+
+  <main class="wrap" id="main-content" tabindex="-1">
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title">服務入口</h1>
+      <p>從這裡查看 SingLien 提供的各項服務。</p>
+      <div class="hero-art" aria-hidden="true">
+        <span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-title">
+      <h2 id="services-title">服務連結</h2>
+      <p class="empty"><span class="empty-mark" aria-hidden="true">＋</span>目前尚未上架服務。新服務會在此公告。</p>
+
+      <!-- 第一項服務上架時，刪除上方 class="empty" 的段落，並取消下方清單的註解。
+           每新增一項服務，複製一個 li，再更新網址、名稱和說明。 -->
+      <!--
+      <ul class="service-list" role="list">
+        <li>
+          <a class="service-card" href="https://example.com/">
+            <strong>服務名稱</strong>
+            <span>服務簡介</span>
+          </a>
+        </li>
+      </ul>
+      -->
+    </section>
+
+    <section class="section" id="privacy-notice" aria-labelledby="notice-title">
+      <h2 id="notice-title">隱私權聲明</h2>
+      <div class="privacy-card notice">
+        <p>這個入口頁供你瀏覽公開資訊與服務連結。瀏覽時無須登入，本頁也不使用 Cookie、廣告追蹤或流量分析工具。GitHub Pages 會基於安全目的記錄並儲存訪客的 IP 位址。</p>
+        <p><a href="#privacy-policy">閱讀完整隱私權政策</a></p>
+      </div>
+    </section>
+
+    <section class="section" id="privacy-policy" aria-labelledby="policy-title">
+      <h2 id="policy-title">隱私權政策</h2>
+      <div class="privacy-card policy">
+        <p>最近更新：<time datetime="2026-12-05">2026 年 12 月 5 日</time></p>
+
+        <section aria-labelledby="scope-title">
+          <h3 id="scope-title">適用範圍</h3>
+          <p>本政策適用於 SingLien 服務入口頁，以及就本頁寄給站方的詢問。從本站連出去的各項服務及第三方網站，依各自公布的隱私權政策處理資料。</p>
+        </section>
+
+        <section aria-labelledby="hosting-title">
+          <h3 id="hosting-title">瀏覽及連線紀錄</h3>
+          <p>本頁沒有登入或表單，也不使用 Cookie、瀏覽器儲存或流量分析工具。本頁由 GitHub Pages 託管。無論訪客是否登入 GitHub，GitHub 都會基於安全目的記錄並儲存訪客 IP 位址。詳情請參閱 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隱私權聲明</a>。</p>
+        </section>
+
+        <section aria-labelledby="email-title">
+          <h3 id="email-title">來信資料</h3>
+          <p>你主動寄信時，站方會收到你的電子郵件地址、來信內容，以及你選擇附上的資料。站方將這些資料用於處理與回覆你的詢問，並在處理詢問或依法需要的期間內保留。請避免在信中提供身分證號、密碼或其他與詢問無關的敏感資訊。</p>
+        </section>
+
+        <section aria-labelledby="rights-title">
+          <h3 id="rights-title">資料權利與聯絡方式</h3>
+          <p>若你對本政策有疑問，或想查詢、更正或請求刪除你提供給站方的資料，請寄信至 <a href="mailto:service@singlien.cc.cd">service@singlien.cc.cd</a>。GitHub 持有的連線紀錄，請依 GitHub 隱私權聲明所列方式聯絡該平台。</p>
+        </section>
+
+        <section aria-labelledby="updates-title">
+          <h3 id="updates-title">政策更新</h3>
+          <p>若本頁的資料處理方式變更，站方會在此更新政策與更新日期。</p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 SingLien</span>
+      <nav class="nav" aria-label="頁尾選單">
+        <a href="#privacy-notice">隱私權聲明</a>
+        <a href="#privacy-policy">隱私權政策</a>
+        <a href="#top">回到頁首</a>
+      </nav>
+    </div>
+  </footer>
+</body>
 </html>
