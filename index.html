@@ -158,29 +158,10 @@
       line-height: 1.35;
     }
 
-    .empty, .privacy-card, .service-card {
+    .privacy-card, .service-card {
       border: 1px solid var(--line);
       border-radius: 1rem;
       background: var(--surface);
-    }
-    .empty {
-      display: flex;
-      align-items: center;
-      gap: .95rem;
-      min-height: 6rem;
-      margin: 0;
-      padding: 1rem 1.25rem;
-      color: var(--muted);
-    }
-    .empty-mark {
-      display: grid;
-      flex: 0 0 2.45rem;
-      place-items: center;
-      height: 2.45rem;
-      border-radius: .65rem;
-      background: var(--mist);
-      color: var(--accent);
-      font-size: 1.15rem;
     }
     .service-list {
       display: grid;
@@ -249,20 +230,15 @@
 
     <section class="section" id="services" aria-labelledby="services-title">
       <h2 id="services-title">服務連結</h2>
-      <p class="empty"><span class="empty-mark" aria-hidden="true">＋</span>目前尚未上架服務。新服務會在此公告。</p>
-
-      <!-- 第一項服務上架時，刪除上方 class="empty" 的段落，並取消下方清單的註解。
-           每新增一項服務，複製一個 li，再更新網址、名稱和說明。 -->
-      <!--
+      <!-- 新增服務時，複製下方一個 li，再更新網址、名稱和說明。 -->
       <ul class="service-list" role="list">
         <li>
-          <a class="service-card" href="https://example.com/">
-            <strong>服務名稱</strong>
-            <span>服務簡介</span>
+          <a class="service-card" href="https://accounting-tools.singlien.cc.cd/">
+            <strong>會計小工具</strong>
+            <span>發票預覽、營業稅試算與簡易計算機。</span>
           </a>
         </li>
       </ul>
-      -->
     </section>
 
     <section class="section" id="privacy-notice" aria-labelledby="notice-title">
