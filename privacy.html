@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SingLien 服務入口的隱私權政策與著作權聲明。">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#f6f8f4">
+  <link rel="icon" href="data:,">
+  <title>隱私權政策｜SingLien</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --canvas: #f6f8f4;
+      --surface: #fff;
+      --ink: #182d29;
+      --muted: #4d625a;
+      --accent: #145a45;
+      --line: #dce5dc;
+      --mist: #e5f3e9;
+      --dark: #132c26;
+      font-family: system-ui, "Microsoft JhengHei", "PingFang TC", sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    a { color: var(--accent); text-underline-offset: .22em; }
+    a:hover { text-decoration-thickness: .13em; }
+    a:focus-visible { outline: 3px solid #08785a; outline-offset: 5px; }
+    [id] { scroll-margin-top: 1.5rem; }
+
+    .wrap { width: min(70rem, calc(100% - 3rem)); margin-inline: auto; }
+
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -10rem;
+      z-index: 2;
+      background: var(--surface);
+      padding: .5rem 1rem;
+    }
+    .skip:focus { top: 1rem; }
+
+    .topbar, .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: .75rem 1.5rem;
+    }
+    .topbar { min-height: 5.25rem; padding-block: .75rem; }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      white-space: nowrap;
+      color: var(--ink);
+      font-size: 1.14rem;
+      font-weight: 750;
+      text-decoration: none;
+    }
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 2.1rem;
+      height: 2.1rem;
+      border-radius: .55rem;
+      background: var(--dark);
+      color: #c9f3d8;
+      font-size: .73rem;
+      letter-spacing: .03em;
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .15rem 1.35rem;
+    }
+    .nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.75rem;
+      color: var(--muted);
+      font-size: .92rem;
+      text-decoration: none;
+    }
+    .nav a:hover { color: var(--accent); text-decoration: underline; }
+
+    .legal { max-width: 49rem; margin-block: clamp(1rem, 4vw, 3rem) 0; }
+
+    .legal-card {
+      padding: clamp(1.25rem, 5vw, 3rem);
+      border: 1px solid var(--line);
+      border-radius: 1.25rem;
+      background: var(--surface);
+    }
+    .legal-card + .legal-card { margin-top: 1.5rem; }
+
+    .legal-card h1 {
+      margin: 0;
+      font-size: clamp(1.9rem, 6vw, 3rem);
+      line-height: 1.25;
+    }
+    .legal-card h2 { margin: 0 0 .35rem; font-size: 1.14rem; line-height: 1.4; }
+    .legal-card p { margin: 0; color: var(--muted); }
+    .legal-card a { overflow-wrap: anywhere; }
+    .policy-content > p { margin-top: .7rem; }
+    .policy-content > section { margin-top: 1.5rem; }
+    #copyright:target { border-color: var(--accent); }
+
+    .footer {
+      margin-top: 3.75rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+    }
+    .footer-inner { min-height: 5.5rem; padding-block: .65rem; }
+
+    @media (max-width: 38rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .topbar { align-items: flex-start; flex-direction: column; gap: .1rem; }
+      .nav { column-gap: .95rem; }
+      .footer-inner { gap: .2rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main-content">跳到主要內容</a>
+  <header class="wrap topbar" id="top">
+    <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">SL</span>SingLien</a>
+    <nav class="nav" aria-label="主選單">
+      <a href="./index.html">回到首頁</a>
+      <a href="#copyright">著作權聲明</a>
+    </nav>
+  </header>
+
+  <main class="wrap legal" id="main-content" tabindex="-1">
+    <article class="legal-card" aria-labelledby="policy-title">
+      <h1 id="policy-title">隱私權政策</h1>
+      <div class="policy-content">
+        <p>最近更新：<time datetime="2026-12-05">2026 年 12 月 5 日</time></p>
+
+        <section aria-labelledby="scope-title">
+          <h2 id="scope-title">適用範圍</h2>
+          <p>本政策適用於 SingLien 服務入口頁，以及就本頁寄給站方的詢問。從本站連出去的各項服務及第三方網站，依各自公布的隱私權政策處理資料。</p>
+        </section>
+
+        <section aria-labelledby="hosting-title">
+          <h2 id="hosting-title">瀏覽及連線紀錄</h2>
+          <p>本頁沒有登入或表單，也不使用 Cookie、瀏覽器儲存或流量分析工具。本頁由 GitHub Pages 託管。無論訪客是否登入 GitHub，GitHub 都會基於安全目的記錄並儲存訪客 IP 位址。詳情請參閱 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隱私權聲明</a>。</p>
+        </section>
+
+        <section aria-labelledby="email-title">
+          <h2 id="email-title">來信資料</h2>
+          <p>你主動寄信時，站方會收到你的電子郵件地址、來信內容，以及你選擇附上的資料。站方將這些資料用於處理與回覆你的詢問，並在處理詢問或依法需要的期間內保留。請避免在信中提供身分證號、密碼或其他與詢問無關的敏感資訊。</p>
+        </section>
+
+        <section aria-labelledby="rights-title">
+          <h2 id="rights-title">資料權利與聯絡方式</h2>
+          <p>若你對本政策有疑問，或想查詢、更正或請求刪除你提供給站方的資料，請寄信至 <a href="mailto:service@singlien.cc.cd">service@singlien.cc.cd</a>。GitHub 持有的連線紀錄，請依 GitHub 隱私權聲明所列方式聯絡該平台。</p>
+        </section>
+
+        <section aria-labelledby="updates-title">
+          <h2 id="updates-title">政策更新</h2>
+          <p>若本頁的資料處理方式變更，站方會在此更新政策與更新日期。</p>
+        </section>
+      </div>
+    </article>
+
+    <section class="legal-card" id="copyright" aria-labelledby="copyright-title">
+      <h2 id="copyright-title">著作權聲明</h2>
+      <p>© 2026 SingLien。本站原創內容由 SingLien 保留著作權。除依法得使用或另有授權外，重製、改作或散布前請先取得同意。本站所引用的第三方內容及商標，其權利屬於各權利人。</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 SingLien</span>
+      <nav class="nav" aria-label="頁尾選單">
+        <a href="./index.html">回到首頁</a>
+        <a href="#top">回到頁首</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
